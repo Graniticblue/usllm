@@ -1,0 +1,18 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# 재생성 가능한 산출물 (코드로 다시 빌드)
+chroma_db/
+*.db
+
+# 데이터 파일 — 회사/개인 정보 포함 가능하므로 커밋 금지
+*.jsonl
+
+# 백업/임시
+*.bak
+
+# OS
+Thumbs.db
+.DS_Store
